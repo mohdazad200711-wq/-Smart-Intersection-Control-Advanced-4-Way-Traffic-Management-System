@@ -1,0 +1,157 @@
+[
+    {
+        "timestamp": "2026-03-15 12:23:04",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:23:46",
+        "vehicleCount": 15,
+        "greenDuration": 40
+    },
+    {
+        "timestamp": "2026-03-15 12:24:27",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:25:06",
+        "vehicleCount": 15,
+        "greenDuration": 40
+    },
+    {
+        "timestamp": "2026-03-15 12:25:53",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:26:33",
+        "vehicleCount": 15,
+        "greenDuration": 40
+    },
+    {
+        "timestamp": "2026-03-15 12:27:21",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:28:00",
+        "vehicleCount": 15,
+        "greenDuration": 40
+    },
+    {
+        "timestamp": "2026-03-15 12:28:49",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:29:26",
+        "vehicleCount": 21,
+        "greenDuration": 52
+    },
+    {
+        "timestamp": "2026-03-15 12:30:24",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:30:58",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:32:07",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:32:40",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:33:40",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:34:10",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:35:13",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:36:34",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:38:29",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:39:01",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:40:05",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:40:45",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:41:45",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:42:20",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:43:19",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:43:54",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:44:53",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:45:38",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:46:40",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    },
+    {
+        "timestamp": "2026-03-15 12:47:17",
+        "vehicleCount": 22,
+        "greenDuration": 54
+    },
+    {
+        "timestamp": "2026-03-15 12:48:17",
+        "vehicleCount": 10,
+        "greenDuration": 30
+    }
+]

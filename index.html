@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Traffic Control System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <h1><i class="fas fa-traffic-light"></i> Smart Intersection Control</h1>
+            <p>Advanced 4-Way Traffic Management System</p>
+        </header>
+
+        <!-- Main Content Area -->
+        <main>
+            <!-- Intersection Area -->
+            <div class="intersection-container">
+                <div class="road vertical"></div>
+                <div class="road horizontal"></div>
+                
+                <!-- Vehicle Visualization Containers -->
+                <div class="traffic-overlay" id="traffic-overlay">
+                    <div class="lane-ns"></div>
+                    <div class="lane-ew"></div>
+                </div>
+
+                <!-- Visual Poet Data Overlay -->
+                <div id="visual-poet-layer" class="poet-overlay"></div>
+
+                <!-- Crosswalks -->
+                <div class="crosswalk north-cw"></div>
+                <div class="crosswalk south-cw"></div>
+                <div class="crosswalk east-cw"></div>
+                <div class="crosswalk west-cw"></div>
+
+                <!-- Traffic Lights -->
+                <div class="traffic-light north-light" id="light-north">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                    <div class="timer">--</div>
+                    <div class="label">North</div>
+                </div>
+
+                <div class="traffic-light south-light" id="light-south">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                    <div class="timer">--</div>
+                    <div class="label">South</div>
+                </div>
+
+                <div class="traffic-light east-light" id="light-east">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                    <div class="timer">--</div>
+                    <div class="label">East</div>
+                </div>
+
+                <div class="traffic-light west-light" id="light-west">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                    <div class="timer">--</div>
+                    <div class="label">West</div>
+                </div>
+            </div>
+
+            <!-- Control Panel Panel -->
+            <aside class="control-panel">
+                <h2><i class="fas fa-sliders-h"></i> Equation Control</h2>
+                
+                <div class="status-card">
+                    <h3>System Status</h3>
+                    <div class="status-indicator active" id="system-status">Operating Normally</div>
+                    <div class="phase-info">Current Phase: <span id="current-phase" class="highlight">NS Flow</span></div>
+                </div>
+
+                <div class="control-group">
+                    <h3>Operation Mode</h3>
+                    <div class="toggle-container">
+                        <input type="checkbox" id="mode-toggle" checked>
+                        <label for="mode-toggle" class="toggle-label"></label>
+                        <span class="toggle-text" id="mode-text">Automatic (Smart Timing)</span>
+                    </div>
+                </div>
+
+                <!-- Mic System -->
+                <div class="mic-system">
+                    <h3><i class="fas fa-microphone-alt"></i> Voice Command System</h3>
+                    <div class="mic-controls">
+                        <button id="mic-btn" class="mic-btn">
+                            <i class="fas fa-microphone"></i>
+                        </button>
+                        <div class="mic-status">
+                            <span id="mic-status-text">Click to Speak</span>
+                            <div id="voice-log" class="voice-log">Waiting for command...</div>
+                        </div>
+                    </div>
+                    <div class="mic-help">
+                        Try: "Manual", "Automatic", "North South", "East West", "Emergency"
+                    </div>
+                </div>
+
+                <!-- Density Inputs -->
+                <div class="density-controls" id="density-controls">
+                    <h3><i class="fas fa-car-side"></i> Traffic Density (n)</h3>
+                    <div class="slider-group">
+                        <div class="slider-info">
+                            <span>North/South: <span id="ns-n-val" class="count">10</span> cars</span>
+                        </div>
+                        <input type="range" id="ns-density" min="0" max="25" value="10" class="slider">
+                    </div>
+                    <div class="slider-group">
+                        <div class="slider-info">
+                            <span>East/West: <span id="ew-n-val" class="count">10</span> cars</span>
+                        </div>
+                        <input type="range" id="ew-density" min="0" max="25" value="10" class="slider">
+                    </div>
+                </div>
+
+                <div class="manual-controls disabled" id="manual-controls">
+                    <h3>Manual Override</h3>
+                    <button class="btn btn-primary" id="btn-ns-flow" disabled>
+                        <i class="fas fa-arrow-up"></i> Allow North/South <i class="fas fa-arrow-down"></i>
+                    </button>
+                    <button class="btn btn-secondary" id="btn-ew-flow" disabled>
+                        <i class="fas fa-arrow-left"></i> Allow East/West <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-danger" id="btn-all-red" disabled>
+                        <i class="fas fa-stop-circle"></i> Emergency (All Red)
+                    </button>
+                </div>
+
+                <div class="timing-config">
+                    <h3>Smart Equation (Backend)</h3>
+                    <div class="equation-box">
+                        <code id="active-equation">Gd = T_min + (n * t_v)</code>
+                    </div>
+                </div>
+
+                <!-- Dataset Section -->
+                <div class="dataset-stats">
+                    <h3><i class="fas fa-database"></i> Live Traffic Logs</h3>
+                    <div id="dataset-list" class="dataset-list">
+                        <div class="dataset-placeholder">Waiting for data...</div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
